@@ -5,7 +5,7 @@ This addon is for those who wish to make custom models for Realflight 8 in blend
 This wiki will only document the features that I've added. For documentation of the other settings, visit the official wiki for the built-in FBX exporter [here](http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Import-Export/Autodesk_FBX).
 
 Features:
-* Properly handle exporting Realflight properties on objects
+* [Properly handle exporting Realflight properties on objects](https://github.com/robertlong13/io_scene_realflight/wiki/NUP-Properties)
   * Properties beginning with "NUP_" will automatically be added to the "UDP3DSMAX" property
   * The "UDP3DSMAX" property can also be set directly as a string, and "\r" is properly escaped as a carriage return
 
